@@ -1,0 +1,49 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #f5f6fa; color: #20233c; font: 16px Arial, sans-serif }
+.wrap { width: min(1060px, 92%); margin: auto }
+header { background: #20233c; color: white; padding: 18px 0; font-size: 22px; font-weight: bold }
+header b { color: #ffba40; margin-right: 5px }
+main { padding: 30px 0 }
+h1 { margin: 0; font-size: clamp(28px, 4vw, 38px) }
+p { color: #565971; margin: 10px 0 20px; line-height: 1.45 }
+form, nav, .stars { display: flex }
+input, button { font: inherit; border: 0; border-radius: 9px; padding: 13px 22px }
+input { flex: 1; min-width: 0; border: 1px solid #d5d7e5; margin-right: 10px; padding-left: 15px }
+button { cursor: pointer; color: white; background: #5146ca }
+button:hover { background: #39319b }
+nav { margin: 20px 0; gap: 8px }
+nav button { background: transparent; padding: 11px 15px; color: #545875 }
+nav button:hover, nav [aria-pressed=true] { color: #4236bd; background: #e6e4ff }
+#message { color: #983d26 }
+section { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 20px }
+article { background: white; border-radius: 14px; overflow: hidden; box-shadow: 0 2px 8px #25274112 }
+.info { padding: 16px 12px 10px }
+h2 { font-size: 19px; margin: 0 0 6px }
+small { color: #63657b; font-size: 15px }
+.stars { margin: 6px 0 0 -7px }
+.stars button { background: none; padding: 0; width: 36px; height: 42px; font-size: 30px; color: #cbd0df }
+.stars .gold, .stars button:hover { color: #eba000 }
+
+
+article { display: flex; min-height: 153px }
+.art { width: 30%; flex: none; background: linear-gradient(140deg,#383077,#887cef); color: white; display: grid; place-items: center; font-size: 46px; position: relative }
+article:nth-child(3n+2) .art { background: linear-gradient(140deg,#11535b,#49a696) }
+article:nth-child(3n) .art { background: linear-gradient(140deg,#95355d,#f09665) }
+.art img { position: absolute; width: 100%; height: 100%; object-fit: cover; inset: 0 }
+.info { min-width: 0; overflow-wrap: anywhere; display: flex; flex-direction: column }
+.stars { margin-top: auto; padding-top: 6px }
+h2 a { color: inherit; text-decoration: none }
+h2 a:hover { text-decoration: underline }
+footer { margin: 26px 0; color: #565971; font-size: 14px }
+footer a { color: #5146ca }
+@media(max-width:370px) { .stars button { width: 30px } input { padding: 10px } }
+
+nav { flex-wrap: wrap; align-items: center }
+#sorting { margin-left: auto; font-size: 15px; color: #545875 }
+select { font: inherit; margin-left: 6px; border: 1px solid #d5d7e5; border-radius: 9px; background: white; padding: 10px; color: #20233c }
+.remove { align-self: flex-start; background: transparent; padding: 7px 10px; margin-left: -8px; color: #a63343; font-size: 15px }
+.remove:hover { background: #ffedf0 }
+@media (max-width: 720px) {
+  #sorting { width: 100%; margin-top: 6px }
+  select { display: block; width: 100%; margin: 5px 0 0 }
+}

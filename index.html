@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>КиноПолка — мои оценки</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header><div class="wrap"><b>▶</b> КиноПолка</div></header>
+  <main class="wrap">
+    <h1>Каталог сериалов</h1>
+    <p>Поставьте сериалу от 1 до 5 звёзд. Повторный выбор той же оценки снимет её.</p>
+    <form>
+      <input type="search" aria-label="Название сериала" placeholder="Название сериала, например Girls" maxlength="80">
+      <button>Найти</button>
+    </form>
+    <nav>
+      <button id="all" aria-pressed="true">Каталог</button>
+      <button id="rated" aria-pressed="false">Мои оценки</button>
+      <label id="sorting" hidden>Сортировка
+        <select id="sort">
+          <option value="high">Сначала высокие оценки</option>
+          <option value="low">Сначала низкие оценки</option>
+          <option value="az">По алфавиту · А–Я</option>
+          <option value="za">По алфавиту · Я–А</option>
+        </select>
+      </label>
+    </nav>
+    <p id="message" role="status"></p>
+    <button id="retry" hidden>Повторить запрос</button>
+    <section aria-label="Сериалы"></section>
+    <footer>Данные и постеры · <a href="https://www.tvmaze.com/" target="_blank" rel="noopener">TVmaze</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA</a></footer>
+  </main>
+  <template>
+    <article>
+      <div class="art" aria-hidden="true"></div>
+      <div class="info">
+        <h2><a target="_blank" rel="noopener"></a></h2>
+        <small></small>
+        <div class="stars"></div>
+      </div>
+    </article>
+  </template>
+</body>
+</html>
+
